@@ -11,7 +11,7 @@ export default {
     theme: {
         extend: {
             backgroundImage: {
-                'grid-pattern': `linear-gradient(to bottom, theme('colors.neutral.950 / 0%'), theme('colors.neutral.950 / 100%')), url('${noiseDataUri}')`
+                'grid-pattern': `linear-gradient(to bottom, rgba(26, 5, 51, 0), rgba(26, 5, 51, 0.85)), url('${noiseDataUri}')`
             },
             colors: {
                 neutral: colors.neutral
